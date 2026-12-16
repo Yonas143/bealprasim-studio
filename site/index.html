@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="robots" content="noindex">
+<meta name="description" content="Bealprasim Demere, software engineer and CTF player in Adama, Ethiopia. Explore web and mobile projects, software architecture and security work.">
+<title>Bealprasim Demere · Software Engineer</title>
+<link rel="icon" href="assets/smile.svg">
+<link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+<script src="assets/matter.min.js" defer></script>
+<script src="letters.js" defer></script>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="sphere" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20M4 6q8 3 16 0M4 18q8-3 16 0"/></symbol>
+<symbol id="reload" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></symbol>
+<symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h2c6.5 0 7 12 14 12h2m-4-4 4 4-4 4M3 18h2q2 0 4-3m4-6q2-3 5-3h3m-4-4 4 4-4 4"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 4V3H5Q3 3 3 5v10h1"/></symbol>
+<symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<a class="skip" href="#projects">Skip to projects</a>
+<main>
+<section class="hero" id="home" aria-labelledby="name">
+  <header>
+    <a href="#about" class="profile">
+      <img src="assets/portrait.svg" alt="" width="52" height="52">
+      <div><h1 id="name">Bealprasim Demere</h1><span>Software Engineer</span></div>
+    </a>
+    <div class="local"><svg aria-hidden="true"><use href="#sphere"/></svg>Adama, Ethiopia <time></time></div>
+    <nav aria-label="Main">
+      <button class="menu" aria-haspopup="dialog" aria-controls="jump" aria-expanded="false" hidden><i aria-hidden="true"></i>Menu</button>
+      <a class="pill" href="#contact" aria-label="Contact Bealprasim">Contact <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </nav>
+  </header>
+  <div class="stage" aria-hidden="true">
+    <div class="fallback">BEAL<wbr>PRASIM</div>
+    <div class="board"></div>
+    <div class="drag-note">Drag me<svg viewBox="0 0 92 76"><path d="M78 3C89 24 54 36 37 26 19 15 42 6 44 24 47 42 33 57 10 64m8-17L8 65q7-1 19 1"/></svg></div>
+  </div>
+  <div class="hero-base">
+    <div class="play" hidden>
+      <button id="throw" aria-label="Shuffle letters"><svg aria-hidden="true"><use href="#shuffle"/></svg>Shuffle</button>
+      <button id="reset" aria-label="Reset letters"><svg aria-hidden="true"><use href="#reload"/></svg>Reset</button>
+    </div>
+    <a class="pill primary" href="#projects">View projects <svg aria-hidden="true"><use href="#down"/></svg></a>
+    <div class="social">
+      <a href="https://github.com/prazim-projects" aria-label="GitHub projects by Bealprasim">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <a href="https://t.me/gebicalculus" aria-label="Telegram, message Bealprasim">Telegram <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+  </div>
+  <span class="sr" id="play-status" role="status"></span>
+</section>
+<section id="projects" tabindex="-1" class="page" aria-labelledby="work-title">
+  <div class="section-head"><h2 id="work-title">Selected projects</h2><a class="next" href="#about">About me <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+  <div class="work">
+    <article id="ethio" tabindex="-1">
+      <a href="https://ethio-underground.vercel.app/" aria-label="Ethio Underground, visit project">
+        <div class="cover"><img src="art/ethio.svg" alt="" width="1600" height="1000"></div>
+        <h3>Ethio Underground <svg aria-hidden="true"><use href="#out"/></svg></h3>
+      </a>
+      <p>A place to discover independent Ethiopian musicians, poets, photographers and filmmakers.</p>
+      <small>Ionic · Vue 3 · Django · GraphQL</small>
+    </article>
+    <article id="graphql" tabindex="-1">
+      <a href="https://leab.pythonanywhere.com/" aria-label="Vulnerable GraphQL, visit project">
+        <div class="cover"><img src="art/graphql.svg" width="1600" height="1000" alt=""></div>
+        <h3>Vulnerable GraphQL <svg aria-hidden="true"><use href="#out"/></svg></h3>
+      </a>
+      <p>A practice blog built for learning about API security in a controlled setting.</p>
+      <small>Python · Django · GraphQL</small>
+    </article>
+    <article id="affiliate" tabindex="-1">
+      <a href="https://github.com/prazim-projects/affiliate-marketing-website" aria-label="Affiliate marketing, view source on GitHub">
+        <div class="cover"><img src="art/affiliate.svg" width="1600" height="1000" alt=""></div>
+        <h3>Affiliate marketing <svg aria-hidden="true"><use href="#out"/></svg></h3>
+      </a>
+      <p>A web app that pairs server-rendered Django pages with a REST API for affiliate marketing.</p>
+      <small>Django REST Framework · Templates</small>
+    </article>
+    <article id="astu" tabindex="-1">
+      <a href="https://www.scribd.com/document/812996900/Project-proposal" aria-label="ASTU route guide, read case study">
+        <div class="cover"><img src="art/astu.svg" width="1600" height="1000" alt=""></div>
+        <h3>ASTU route guide <svg aria-hidden="true"><use href="#out"/></svg></h3>
+      </a>
+      <p>A software architecture case study on helping visitors find their way around the ASTU campus.</p>
+      <small>Requirements engineering · System design</small>
+    </article>
+    <article id="portfolio" tabindex="-1">
+      <a href="https://www.prasimbaal.ninja/" aria-label="Original portfolio, visit website">
+        <div class="cover"><img src="art/portfolio.svg" width="1600" height="1000" alt=""></div>
+        <h3>Original portfolio <svg aria-hidden="true"><use href="#out"/></svg></h3>
+      </a>
+      <p>My collection of projects, notes and competition results.</p>
+      <small>Vue 3 · Tailwind CSS</small>
+    </article>
+  </div>
+</section>
+<section id="about" class="page" tabindex="-1" aria-labelledby="about-title">
+  <div class="section-head"><h2 id="about-title">About me</h2><a class="next" href="#contact">Contact <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+  <div class="bio">
+    <div class="photo"><img src="assets/portrait.svg" alt="" width="800" height="800" loading="lazy"></div>
+    <div class="prose">
+      <p>I’m Bealprasim Demere, a software engineer in Adama, Ethiopia. I build web and mobile apps and compete in capture the flag competitions.</p>
+      <h3 id="skills" tabindex="-1">Skills & tools</h3>
+      <dl>
+        <div><dt>Web & mobile</dt><dd>Vue 3, Nuxt, Ionic, Capacitor and Bootstrap</dd></div>
+        <div><dt>Backend</dt><dd>Python, Django REST Framework, GraphQL, MySQL and Telegram bots</dd></div>
+        <div><dt>Security</dt><dd>Burp Suite, Nmap and Android Debug Bridge</dd></div>
+      </dl>
+      <h3 id="experience" tabindex="-1">Experience & education</h3>
+      <dl>
+        <div><dt>2025</dt><dd>I worked on the backend at ZSECured Tech and built a digital exam archive during a university internship.</dd></div>
+        <div><dt>2025</dt><dd>My team ranked first in Ethiopia in picoCTF. With Team Okiru, I placed third at Ethio-Cybershield.</dd></div>
+        <div><dt>2021–2026</dt><dd>BSc in Software Engineering, with a focus on web and mobile development and cybersecurity.</dd></div>
+        <div><dt>2016–2019</dt><dd>I started programming and exploring Linux at SOS Herman Gmeiner School.</dd></div>
+      </dl>
+      <h3 id="writing" tabindex="-1">Writing</h3>
+      <a class="writing" href="https://www.prasimbaal.ninja/blog/">Pyrat on TryHackMe <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <small>29 March 2026 · CTF notes</small>
+    </div>
+  </div>
+</section>
+<section id="contact" tabindex="-1" class="page" aria-labelledby="contact-title">
+  <h2 id="contact-title">Get in touch</h2>
+  <p>Have a project in mind? Send me an email or find me on Telegram.</p>
+  <div class="email"><a id="address" href="mailto:prasimcontact@gmail.com">prasimcontact@gmail.com</a><button id="copy-email" class="pill" hidden><svg aria-hidden="true"><use href="#copy"/></svg>Copy email</button></div>
+  <div class="message" role="status"></div>
+  <div class="links">
+    <a href="https://t.me/gebicalculus">Telegram <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <a href="https://github.com/prazim-projects" aria-label="GitHub projects by Bealprasim">GitHub projects <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <a href="https://github.com/prasimbaal">GitHub profile <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <a href="https://x.com/bealprazim">X <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+  <footer><span>© 2026 Bealprasim Demere</span><a href="#home">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a></footer>
+</section>
+</main>
+<dialog id="jump" aria-labelledby="menu-title">
+  <div class="dialog-body">
+  <div class="dialog-head"><h2 id="menu-title">Menu</h2><button id="close">Close <svg aria-hidden="true"><use href="#cross"/></svg></button></div>
+  <div class="query">
+    <label for="query"><svg aria-hidden="true"><use href="#lens"/></svg>Search</label>
+    <input type="text" id="query" autofocus autocomplete="off" placeholder="Sections or projects">
+    <button id="clear" hidden>Clear</button>
+  </div>
+  <div id="count" role="status"></div>
+  <nav aria-label="Portfolio sections">
+    <a href="#projects">Projects</a>
+    <a href="#about">About me</a>
+    <a href="#skills">Skills & tools</a>
+    <a href="#experience" data-keywords="education picoctf competitions">Experience & education</a>
+    <a href="#writing" data-keywords="blog pyrat tryhackme">Writing</a>
+    <a href="#contact" data-keywords="copy email github telegram">Contact</a>
+  </nav>
+  <nav aria-label="Individual projects" class="results" hidden></nav>
+  </div>
+</dialog>
+</body></html>
